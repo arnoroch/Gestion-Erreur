@@ -1,0 +1,16 @@
+@page "/exception-test"
+
+<PageTitle>Exception Test</PageTitle>
+
+<h1>Exception Test</h1>
+
+<p>Click the button below to test standard exception handling.</p>
+
+<button class="btn btn-danger" @onclick="ThrowException">Throw Exception</button>
+
+@code {
+    private void ThrowException()
+    {
+        throw new InvalidOperationException("This is a test exception thrown from the test page.");
+    }
+}
